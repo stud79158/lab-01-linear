@@ -1,0 +1,36 @@
+# Source material and local instructions
+/GoogleDocs/
+/AGENTS.md
+/AGENT.md
+/w64devkit/
+
+# Visual Studio
+.vs/
+**/Debug/
+**/Release/
+**/x64/
+**/x86/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+build/
+obj/
+bin/
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+*.pch
+*.ipch
+*.log
+*.tmp
+/tmp/
+
+# Local launcher
+/run.bat
